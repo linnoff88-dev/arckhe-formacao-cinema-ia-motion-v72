@@ -9,7 +9,7 @@ Um loop de 6 segundos, 1920x1080, sobre uma linha do tempo de ediçêo.
 - Fim (4,2–6 s): a cabeça volta à esquerda e para. O último quadro é igual ao primeiro.
 
 S — ESTILO
-Visual: fundo #0c0c10 com luz suave no centro, trilho #3f3f47, cabeça de leitura #e9b949 (a única cor de destaque), título branco #f4f4f5 em sem serifa do sistema, peso 700.
+Visual: fundo #0a0a14 com luz suave no centro, trilho #3f3f47, cabeça de leitura #e9b949 (a única cor de destaque), título branco #f4f4f5 em sem serifa do sistema, peso 700.
 Movimento: nada em velocidade constante (power1 a power3, entrada e saída suaves); o título fica pelo menos 1,2 s legível; uma coisa se move por vez.
 
 E — EXAMINAR

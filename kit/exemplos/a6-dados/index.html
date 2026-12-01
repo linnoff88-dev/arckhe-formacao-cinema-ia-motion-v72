@@ -1,13 +1,14 @@
 <!doctype html>
 <html lang="pt-BR">
   <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=1920, height=1080" />
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
     <style>
       * { margin: 0; padding: 0; box-sizing: border-box; }
-      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0c0c10; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0a0a14; }
       #root { width: 100%; height: 100%; position: relative; font-family: ui-sans-serif, system-ui, sans-serif; }
       #titulo { position: absolute; left: 200px; top: 120px; color: #f4f4f5; font-size: 72px; font-weight: 700; line-height: 1.1; }
       #nota { position: absolute; left: 200px; top: 220px; color: #a1a1aa; font-size: 36px; }
@@ -64,7 +65,7 @@
       const linha = svg.selectAll("g").data(dados).join("g").attr("transform", (d) => `translate(0,${y(d.cena)})`);
       linha.append("text").attr("class", "rotulo").attr("x", 0).attr("y", y.bandwidth() / 2 + 12).text((d) => d.cena);
       linha.append("rect").attr("class", "barra").attr("x", 260).attr("height", y.bandwidth()).attr("width", (d) => x(d.planos))
-        .attr("fill", (d, i) => (i === 1 ? "#e9b949" : "#3f3f47"));
+        .attr("fill", (d, i) => (i === 1 ? "#6c67bd" : "#3f3f47"));
       linha.append("text").attr("class", "valor").attr("x", (d) => 260 + x(d.planos) + 20).attr("y", y.bandwidth() / 2 + 12).text((d) => d.planos);
 
       const tl = gsap.timeline({ paused: true });

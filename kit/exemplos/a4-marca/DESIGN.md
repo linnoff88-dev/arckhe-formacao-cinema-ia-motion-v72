@@ -3,7 +3,7 @@
 Uma frase: fundo escuro e calmo, uma ideia por vez, luz em vez de cor; o amarelo só aparece em detalhe.
 
 ## Cores
-- fundo: #0c0c10
+- fundo: #0a0a14
 - superfície: #1c1c22
 - linha: #3f3f47
 - texto: #f4f4f5

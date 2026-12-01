@@ -89,7 +89,7 @@
         {
           "rot": "Archivo · kit/exemplos/a8-abertura/abertura.css",
           "icone": "arquivo",
-          "conteudo": "/* tokens del DESIGN.md + layout que sirve a los dos formatos (16:9 y 9:16) */\n:root { --fundo: #0c0c10; --superficie: #1c1c22; --linha: #3f3f47; --texto: #f4f4f5; --texto2: #a1a1aa; --destaque: #e9b949; }\n* { margin: 0; padding: 0; box-sizing: border-box; }\nhtml, body { overflow: hidden; background: var(--fundo); }\n#root { width: 100%; height: 100%; position: relative; font-family: ui-sans-serif, system-ui, sans-serif; }\n#luz { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, var(--superficie) 0%, var(--fundo) 70%); }\n#bloco { position: absolute; left: 10%; right: 10%; top: 50%; transform: translateY(-50%); }\n#rotulo { color: var(--texto2); font-size: 40px; letter-spacing: 0.2em; text-transform: uppercase; line-height: 1.3; }\n#titulo { color: var(--texto); font-size: 150px; font-weight: 700; line-height: 1.1; margin-top: 36px; }\n#apoio { color: var(--texto2); font-size: 54px; line-height: 1.2; margin-top: 40px; }\n#trilho { position: absolute; left: 10%; right: 10%; bottom: 14%; height: 4px; background: var(--linha); transform-origin: left center; }\n#cabeca { position: absolute; left: 10%; bottom: calc(14% - 38px); width: 18px; height: 80px; background: var(--destaque); border-radius: 4px; }\n/* 9:16: la misma pieza, letra más grande en relación al ancho, todo apilado */\n.vertical #titulo { font-size: 132px; }\n.vertical #apoio { font-size: 56px; }\n.vertical #rotulo { font-size: 36px; }"
+          "conteudo": "/* tokens del DESIGN.md + layout que sirve a los dos formatos (16:9 y 9:16) */\n:root { --fundo: #0a0a14; --superficie: #1c1c22; --linha: #3f3f47; --texto: #f4f4f5; --texto2: #a1a1aa; --destaque: #e9b949; }\n* { margin: 0; padding: 0; box-sizing: border-box; }\nhtml, body { overflow: hidden; background: var(--fundo); }\n#root { width: 100%; height: 100%; position: relative; font-family: ui-sans-serif, system-ui, sans-serif; }\n#luz { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, var(--superficie) 0%, var(--fundo) 70%); }\n#bloco { position: absolute; left: 10%; right: 10%; top: 50%; transform: translateY(-50%); }\n#rotulo { color: var(--texto2); font-size: 40px; letter-spacing: 0.2em; text-transform: uppercase; line-height: 1.3; }\n#titulo { color: var(--texto); font-size: 150px; font-weight: 700; line-height: 1.1; margin-top: 36px; }\n#apoio { color: var(--texto2); font-size: 54px; line-height: 1.2; margin-top: 40px; }\n#trilho { position: absolute; left: 10%; right: 10%; bottom: 14%; height: 4px; background: var(--linha); transform-origin: left center; }\n#cabeca { position: absolute; left: 10%; bottom: calc(14% - 38px); width: 18px; height: 80px; background: var(--destaque); border-radius: 4px; }\n/* 9:16: la misma pieza, letra más grande en relación al ancho, todo apilado */\n.vertical #titulo { font-size: 132px; }\n.vertical #apoio { font-size: 56px; }\n.vertical #rotulo { font-size: 36px; }"
         },
         {
           "rot": "Archivo · kit/exemplos/a8-abertura/abertura.js",
@@ -316,12 +316,12 @@
       "links": [
         {
           "t": "Curso 4 de la formación: la fábrica de video con agentes",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-motion-v72/
           "icone": "seta"
         },
         {
           "t": "Curso 5: sitios cARCKHÉtográficos (el video se vuelve página)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-motion-v72/
           "icone": "camadas"
         },
         {
