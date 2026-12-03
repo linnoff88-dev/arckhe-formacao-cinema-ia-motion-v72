@@ -4,7 +4,7 @@
 
 Curso 3 de 6 da **Formação Carckhe com IA** do ARCKHÉ AI (conteúdo aberto e gratuito), no formato ARCKHÉ AI Learning v7.2, em português, inglês e espanhol.
 
-- Curso: https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-motion-v72/formacao-carckhe-ia-motion-v72/ ([EN](https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-motion-v72/formacao-carckhe-ia-motion-v72/en/) · [ES](https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-motion-v72/formacao-carckhe-ia-motion-v72/es/))
+- Curso: https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-motion-v72/formacao-carckhe-ia-motion-v72/ ([EN](https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-motion-v72/formacao-carckhe-ia-motion-v72/en/) · [ES](https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-motion-v72/formacao-carckhe-ia-motion-v72/es/))
 - Kit: [`kit/`](kit/) — os blocos de terminal das aulas (`kit/blocos/`), as saídas capturadas (`kit/saidas/`), os exemplos (`kit/exemplos/`) e os conferidores (`conferir.py`, `conferir-design.py`, `costura.sh`, `comparar-quadros.sh`, `karaoke.py`).
 
 Clone em `~/projetos` para os blocos funcionarem como estão:

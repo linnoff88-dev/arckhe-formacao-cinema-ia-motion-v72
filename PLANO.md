@@ -21,7 +21,7 @@ Fontes: `skill-video-explicativo` (pipeline HTML→MP4, Kokoro `pf_dora`), `moti
 
 Simulaçêo: `simfila` na aula 8 (fila de check/render dos dois formatos que falha num render e retoma só o que faltou). Sem `simconversa` (nêo ensina nada aqui que um bloco real nêo ensine melhor).
 Vídeo: nenhum vídeo publicado deste tema (AUDITORIA §c). As peças do `ARCKHÉ-motion-lab` estêo só locais, sem release nem `.vtt`: ficam fora; vêo por link para o guia.
-Próximo curso da ordem: curso 4, `https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-motion-v72/arckhe-formacao-carckhe-ia-motion-v72/ (ainda nêo publicado em 19/10/2026).
+Próximo curso da ordem: curso 4, `https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-motion-v72/arckhe-formacao-cinema-ia-motion-v72/ (ainda nêo publicado em 19/10/2026).
 
 ## Novo / atualizado em relaçêo aos cursos antigos (passo obrigatório do BRIEF)
 
