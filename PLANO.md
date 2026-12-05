@@ -1,4 +1,4 @@
-# PLANO — Motion por código com agente (Formação CARCKHÉ com IA, curso 3 de 6, PILOTO) · 19/10/2026
+# PLANO — Motion por código com agente (Formação Cinema com IA, curso 3 de 6, PILOTO) · 19/10/2026
 
 Público: quem já usa Claude Code ou Codex no terminal. Toda prática é `comando` → trecho literal da saída, com `echo "saída: $?"`; render local, sem crédito e sem API.
 Kit = pasta `kit/` deste repo (o aluno clona o repo em `~/projetos`). Cada bloco "Terminal" é um arquivo `kit/blocos/aNx-*.sh`, roda com `kit/capturar.sh` (TMPDIR próprio, trocado por `/tmp` na saída, timeout 600 s, MemoryMax 8G, um por vez) e a saída vai para `kit/saidas/`; `scripts/resolver-kit.py . --conferir` confere bloco × arquivo testado.
